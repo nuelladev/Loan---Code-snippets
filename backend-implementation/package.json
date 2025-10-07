@@ -1,0 +1,46 @@
+{
+  "name": "loan-application-service",
+  "version": "1.0.0",
+  "description": "Backend microservice for loan application processing",
+  "main": "loan-application-service.js",
+  "scripts": {
+    "start": "node loan-application-service.js",
+    "dev": "nodemon loan-application-service.js",
+    "test": "jest",
+    "lint": "eslint .",
+    "docker:build": "docker build -t loan-application-service .",
+    "docker:run": "docker run -p 3001:3001 loan-application-service"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.11.3",
+    "redis": "^4.6.8",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.0",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^6.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.4",
+    "supertest": "^6.3.3",
+    "eslint": "^8.47.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "loan",
+    "microservices",
+    "kafka",
+    "postgresql",
+    "redis",
+    "jwt",
+    "kubernetes"
+  ],
+  "author": "Backend Engineering Team",
+  "license": "MIT"
+}
